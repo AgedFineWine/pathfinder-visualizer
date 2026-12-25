@@ -1,5 +1,8 @@
 # PathFinder Visualizer
 
+## Status: Archived 12/24/2026
+I have some more interesting projects that I'm currently working on... Will be putting this on the backlog for now.
+
 ## Purpose
 
 PathFinder Visualizer is designed to help visualize and interact with graph-based algorithms, particularly pathfinding algorithms like Dijkstra, A*, and BFS (and other algorithms soon). The goal of this project is to provide an intuitive interface for users to experiment with graph structures, understand how algorithms traverse and explore nodes.
